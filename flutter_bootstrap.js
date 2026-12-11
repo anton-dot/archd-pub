@@ -43,7 +43,7 @@ _flutter.buildConfig = {"engineRevision":"4d35714800b9266b6693a58e1225ecd7e9e45e
 
 // The release helper fills this ID and gives each app entrypoint a fresh URL.
 // Do not register a worker that can reload an editor without user consent.
-const arkiBoardBuild = '20261204T110516416391Z-0aad93a1662a';
+const arkiBoardBuild = '20261211T084734303403Z-e9a13ff62dc7';
 if (!arkiBoardBuild.startsWith('__')) {
   for (const build of _flutter.buildConfig.builds) {
     if (build.mainJsPath) {
